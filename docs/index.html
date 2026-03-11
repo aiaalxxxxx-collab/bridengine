@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BridNet — Decentralized Mesh Messenger</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a12;color:#f0f0f5;font-family:system-ui,-apple-system,sans-serif}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem}
+.logo{width:120px;height:120px;border-radius:28px;background:linear-gradient(135deg,#7c5ce7,#a29bfe);display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:2rem}
+h1{font-size:3.5rem;background:linear-gradient(90deg,#7c5ce7,#a29bfe,#74b9ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+.subtitle{color:#8888a8;font-size:1.3rem;max-width:600px;margin-bottom:2rem}
+.badges{display:flex;gap:1rem;margin-bottom:3rem;flex-wrap:wrap;justify-content:center}
+.badge{padding:0.5rem 1rem;border-radius:20px;background:#1e1e34;color:#a29bfe;font-size:0.9rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;max-width:1000px;padding:2rem}
+.card{background:#12121e;border-radius:16px;padding:1.5rem;border:1px solid #1e1e34;transition:border-color 0.3s}
+.card:hover{border-color:#7c5ce7}
+.card h3{color:#7c5ce7;margin-bottom:0.5rem}
+.card p{color:#8888a8;font-size:0.95rem;line-height:1.5}
+.cta{display:inline-block;padding:1rem 2rem;background:linear-gradient(135deg,#7c5ce7,#a29bfe);color:#fff;text-decoration:none;border-radius:12px;font-size:1.1rem;font-weight:600;margin-top:2rem}
+footer{text-align:center;padding:3rem;color:#555570}
+footer a{color:#7c5ce7}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="logo">🌐</div>
+  <h1>BridNet</h1>
+  <p class="subtitle">Decentralized mesh messenger with Signal-level encryption. Works offline. Built by a 13-year-old from Yakutsk.</p>
+  <div class="badges">
+    <span class="badge">🔐 E2E Encrypted</span>
+    <span class="badge">📡 5 Mesh Transports</span>
+    <span class="badge">🧠 AI Powered</span>
+    <span class="badge">🎨 Custom SDL2 GUI</span>
+    <span class="badge">🆘 Emergency SOS</span>
+  </div>
+  <a href="https://github.com/aysen/bridnet" class="cta">⬇ Download v2.0</a>
+</section>
+
+<section class="features">
+  <div class="card"><h3>🔐 Signal Protocol</h3><p>X3DH key exchange, Double Ratchet, Sealed Sender. Your messages are truly private.</p></div>
+  <div class="card"><h3>📡 Mesh Network</h3><p>WiFi, BLE, LoRa, Tor, DTN. Auto-failover finds the best route to your peers.</p></div>
+  <div class="card"><h3>💬 Full Messaging</h3><p>Reply, forward, edit, delete, reactions, polls, voice, files, stories, and more.</p></div>
+  <div class="card"><h3>🧠 AI Features</h3><p>Smart reply, compose, summarize, translate, transcribe — all local via Ollama.</p></div>
+  <div class="card"><h3>🥷 Privacy First</h3><p>Ghost mode, panic button, tripwire, 2FA, PIN lock, session management.</p></div>
+  <div class="card"><h3>🆘 Emergency</h3><p>SOS broadcast, dead drops, walkie-talkie. Designed for extreme conditions.</p></div>
+</section>
+
+<footer>
+  <p>Built with ❤️ in Yakutsk at -50°C | <a href="https://github.com/aysen/bridnet">GitHub</a> | MIT License</p>
+</footer>
+</body>
+</html>

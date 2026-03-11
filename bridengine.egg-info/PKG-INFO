@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: bridengine
+Version: 1.0.0
+Summary: Mesh engine
+Requires-Python: >=3.10
+Requires-Dist: flet>=0.25.0

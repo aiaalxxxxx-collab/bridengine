@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bridengine"
+version = "1.0.0"
+description = "Mesh engine"
+requires-python = ">=3.10"
+dependencies = ["flet>=0.25.0"]
+
+[project.scripts]
+bridengine = "engine.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["engine*"]

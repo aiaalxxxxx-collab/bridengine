@@ -1,0 +1,50 @@
+# BridEngine Configuration
+
+[engine]
+name = "BridEngine"
+version = "0.1.0"
+mode = "messenger"
+dev = true
+profile = false
+
+[kernel]
+ui_fps = 60
+bg_fps = 1
+max_tasks = 10000
+
+[render]
+backend = "sdl2_opengl"
+width = 1280
+height = 720
+fullscreen = false
+vsync = true
+theme = "dark"
+
+[net]
+port = 9117
+mesh_enabled = true
+dht_enabled = true
+transports = ["tcp", "ble", "wifi_direct"]
+max_peers = 256
+
+[crypto]
+algorithm = "x25519"
+cipher = "chacha20-poly1305"
+sealed_sender = true
+
+[data]
+db_path = "data/bridengine.db"
+wal_mode = true
+cache_size_mb = 64
+
+[media]
+audio_codec = "opus"
+video_codec = "vp8"
+denoise = true
+
+[web]
+user_agent = "BridBrowser/0.1"
+js_enabled = true
+
+[ai]
+enabled = false
